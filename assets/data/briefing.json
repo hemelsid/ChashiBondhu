@@ -1,7 +1,42 @@
 {
  "version": 1,
- "updated": "2026-12-24T13:53:56+00:00",
+ "updated": "2026-12-24T22:55:28+00:00",
  "items": [
+  {
+   "title": "ঋণ পেতেন না যিনি, কঠোর পরিশ্রমে আজ কোটি টাকার মৎস্য খামারের মালিক",
+   "source": "বাংলার আলো নিউজ",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1kVnRHSXhhTjVVOVVadGJFRzdCcVJDTE1DRjh1ZlFHSF9NRnJXRmZCb3E5TEdUQkVHM3dNY2RyYjdKTU9zek1OcVJmMHpZRkpSV2V0bg?oc=5",
+   "published": "2026-12-24T21:19:55+00:00",
+   "topic": "মাছ"
+  },
+  {
+   "title": "ডিজেলের মূল্যবৃদ্ধিতে চাপে পলাশবাড়ীর কৃষক, বাড়ছে চাষাবাদ ও সেচের খরচ",
+   "source": "Daily Bhorer Dak",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBsM2h5T0FMRGJzUzRFR29tcUVxQVFuOXlsNnZ0YXhHcThJc2YzNkxhVlNWVF85T3BSd2I3UFpaVGFlRE5yVDE1WGdYZ09OcVB6ODF6cw?oc=5",
+   "published": "2026-12-24T17:43:47+00:00",
+   "topic": "কৃষি"
+  },
+  {
+   "title": "আগামীকাল দেশের আবহাওয়া কেমন থাকবে, কোথায় শীত বেশি?",
+   "source": "24updatenews",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5mWVpTdFpGY2xuZ0taUWsyRXRCZmUtRjBEbDhWN3ZzVjRiQzJaeUs0Z05qT3ByNC1BVUZ5ZTEyTTk3UldyVktHUWZJUEVNOVdfQUVhbER3?oc=5",
+   "published": "2026-12-24T14:18:25+00:00",
+   "topic": "আবহাওয়া"
+  },
+  {
+   "title": "১০ হাজার বিঘা জমিতে ফসলের স্বপ্ন নিয়ে রায়গঞ্জে নবান্ন উৎসব",
+   "source": "জাতীয় অর্থনীতি",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWl9FMWs1MkFvcGJRRDhQZU9CVW1rS01TMWgxTU9RWHIzVkF0RjNheW1BV0trRkdDZlNvN1dYN2VNVnJ2ZDNFdV9RNlZNOWVOS2FheFRMRGhqSl9IZlF3WEZ5dVFUVTAyZzluRHhoWHdMYnEzZnBDWk1paHBmcnlJZi02U0lYb21uMGxrUUgtVnJnUl8yS0xTUWN6Yw?oc=5",
+   "published": "2026-12-24T14:02:19+00:00",
+   "topic": "কৃষি"
+  },
+  {
+   "title": "বড়দিনের আবহাওয়ার পূর্বাভাস (২৪-২৫ ডিসেম্বর): হ্যানয়ে বৃষ্টি ও ঠান্ডা থাকবে এবং মধ্য ভিয়েতনামের কিছু এলাকায় ভারী বৃষ্টিপাত হবে।",
+   "source": "Vietnam.vn",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPajRicGREVjhqYmFRcWZxZW1iRGNaZGVFdmtRUUZhVXk4VlFzdFloRTdhRnZLY3p3ZXVtSjJWMklidTg0S3pURDNkaUtBcTBUekxfbzJwR1dUVGJYcXRia2V2UWdhZDRfSmc5M2dBQ2VEU0JJQkt6Z3N1MVdTLUsyT1Z4VnBXV0piWkxuZU14RTNQeUd1?oc=5",
+   "published": "2026-12-24T11:46:55+00:00",
+   "topic": "আবহাওয়া"
+  },
   {
    "title": "২৪ ডিসেম্বর, ২০২৬-এর রাত থেকে ৩ জানুয়ারী, ২০২৭ পর্যন্ত আবহাওয়ার পূর্বাভাস: উত্তর ভিয়েতনামে তীব্র শীত অনুভূত হবে এবং কোয়াং ট্রি থেকে দা নাং পর্যন্ত ভারী বৃষ্টিপাত হবে।",
    "source": "Vietnam.vn",
@@ -20,22 +55,8 @@
    "title": "গোপালগঞ্জে লকডাউনে সড়ক অবরোধ, বেড়েছে চাল-সবজির দাম",
    "source": "Bangladesh Journal",
    "url": "https://news.google.com/rss/articles/CBMi1wRBVV95cUxPV0tabGY1Z3FzRkdDQXpLMUxEUlM2TUNiZmRqaF9PdVRVQ044aVg0NVBSR0lPUC14REhfMml2eWhPM3hUT3NXT0dIX1ozZ0w2dEYxX2prLXhqTVhLR1JyYlVWM3A1OG9tbk83WEl5UkRqWlZGeTlDbkRIVDJ5Ykp5UUVGM2Y5Wi1neFVZR2k2c1daczlHVjh5UlZoczRHQ1ZFWmh3Yk05T2tsS0l5eDl5b0M5NDJtY29UcFJVNWVjdjNxazR3djl4cFRuLWk3THpyaTdhNUtuZkVlT3A1OENCc3ZaR1BYRExiLTVJZlEzeWNXbjBLSlJmVWdmd2tDYnYzT1lhWi1GcDFzQWxIZHhmQnZiS0FfbEJtQTBqVUkwMzFUd2ttQ2o2ejcwVkZGWXdGbWxVNGQ1QTF0UHdyUW9ia3lxV0g1YmxhSWxpSUFRSmdmdENwd0tNTExFdFBZZmdYZ2oxZzlxV0RrSGFjLTdWUkFULVA4M3VJdEZmanlrY2NhYWRfOFd1R2dYY2NfSExBa09wcVNsclNiNG0wVE9CZjl3bzZmOWJNWTBYWEp4eDN1a0dwWm12ZWl4bWdETnlWNEdkQXQ3TDVRN3hDZHo1SVptQ3pPemd3VE5CdmxZTDlEUnN5Q0ZWZXYwOXhIUUtMeHZiZ3VPQVAwWnQtSjM2TkUwUmx5ZjNibFk5RlNfT1ZVeWd5RDdhZ2JhanNvU0VSSW5FbDR0SjBFMmhleXp5ZUthVlk3OEVmVWRLQ0RZR29TOURQRk1LdXpaS2F4MXBHWGE0WFRVZw?oc=5",
-   "published": "2026-12-24T09:30:00+00:00",
+   "published": "2026-12-24T09:37:00+00:00",
    "topic": "বাজার"
-  },
-  {
-   "title": "যুক্তরাষ্ট্রে শীতকালীন ঝড় বড়দিনের পুনর্মিলনকে হুমকির মুখে ফেলেছে।",
-   "source": "Vietnam.vn",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVUJrUEJIVUI1TTBlSVl5S2xpU2ZFOWJFeWx0OXYxNUxVX2UtcE5pYlkxNG1HWUt1RW83QUR3dUNJTVE3Q29aYTFOaXJrUWlSN2hRdzdCMVAycWx3VWJBV2lQOXl1YVgyNklaVHVkX2tqd2RPZkZXYTA3UGV6eG1tU05GbFJCb2tGR3l5eTNOMA?oc=5",
-   "published": "2026-12-24T09:09:40+00:00",
-   "topic": "আবহাওয়া"
-  },
-  {
-   "title": "ঋণ পেতেন না যিনি, কঠোর পরিশ্রমে আজ কোটি টাকার মৎস্য খামারের মালিক",
-   "source": "বাংলার আলো নিউজ",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1kVnRHSXhhTjVVOVVadGJFRzdCcVJDTE1DRjh1ZlFHSF9NRnJXRmZCb3E5TEdUQkVHM3dNY2RyYjdKTU9zek1OcVJmMHpZRkpSV2V0bg?oc=5",
-   "published": "2026-12-24T09:00:05+00:00",
-   "topic": "মাছ"
   },
   {
    "title": "বড়দিনে শীতের দাপট কমবে বাংলায়, বাড়বে রাতের তাপমাত্রা! ঘন কুয়াশার সতর্কতা একাধিক জেলায়",
@@ -80,10 +101,10 @@
    "topic": "কৃষি"
   },
   {
-   "title": "শহরমুখী জনস্রোত ফেরাতে কৃষি হোক আসল ঠিকানা",
-   "source": "Jagonews24",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBZYVJUUzFSbUh5VHQyd1FQb0FaVlFnbHpmSjdOTmVoV3VkamlZV1c1dDdQRmxfcXUyanBGLWRseklMTjBNUFF5aTE3OWFkMlZtOVpBTUU5cVBuM2Zlc1pv?oc=5",
-   "published": "2026-12-24T04:32:59+00:00",
+   "title": "কৃষি সম্প্রসারণ পরিষেবা কৃষকদের পাশাপাশি কাজ করে।",
+   "source": "Vietnam.vn",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9iN0UzTXRZYXZTaW1QVjZJTkdsc29GYmIteUlOMlZQVGJWU1M5dVNQVUJVTy1mVDJzN0tTekxvSEIzbkZKOUpUOTZURjAyYllCanVadUowaTVmSFhrbU83aGU4VXYtSVZmWmJEdg?oc=5",
+   "published": "2026-12-24T04:03:09+00:00",
    "topic": "কৃষি"
   },
   {
@@ -91,27 +112,6 @@
    "source": "Daily Bangla Post",
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBIWFk0eUZHWVhZRDFDa05IcDdXOUFQN2xMRkpHQkxlNE5lUmdqQWl6SmdabndUWnl3SU85SWFhMEFYbU12U2RWLTZTTVhWWng5NEJLeE1TMEU?oc=5",
    "published": "2026-12-24T03:57:00+00:00",
-   "topic": "কৃষি"
-  },
-  {
-   "title": "বেড়েছে শীতের তীব্রতা, বৃষ্টি নিয়ে যা বলছে আবহাওয়া অধিদপ্তর",
-   "source": "The Daily Campus",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1yZ0Z6akdmZE95Vm4yNnN6VTdFbmZ0RG14RGJuSGNkUGsxRzZlSG5uTC1sZkZsb3hIc3Y4SUhQaURUdG45UTVwWENmWGF2UkJ3S3ZTSFFtdll0SkI5SjZOWjViZ9IBaEFVX3lxTFB0a0daRG1zd3VHQ0dQcHIzaHVCUzUzdzk1SkI5d240OC1BZHE0ZHpGQXhZWXVfLWZKaFRHQjhTUUNfT0xha1pldXJrajBTQjkzclQtVnZZNnZpVVdsSERSc25wbGZrell1?oc=5",
-   "published": "2026-12-24T02:39:12+00:00",
-   "topic": "আবহাওয়া"
-  },
-  {
-   "title": "নারী কৃষকের স্বীকৃতি",
-   "source": "SAMAKAL",
-   "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxONjB6OVBjQmZTNVB1b0ZobGRsSjU5VFVEdndjMVd2emtqb1lDaGVWMTBHZWdiTDJZMDJSRWJLcVpRVnBjc0JXNUFvdlZpT1hMcHM1ajF2OW5TbnRJc1JMZHdSRUh5QWxLUHdOX3o5S21kWG8tTURkU3lMN1NGOFBXek5oUndFQWp0TkRrYkVVM1h4VVZPMGp1MlV1R0NxUldra1JFQ3J2NUZsczdsN2ZRamZUQVZydlZkME5pWVA2dU9kZzhXRTJmZnFrcDR5U0kwMG1HUklvYWhuYlROc3U3XzRoTFRZSEhmVm1LRGZoMUE3Y29ET0xndTdnd2JGRm1nenZLRklDVWFPMFBjMi0wdHZFelZuTVhJcHNTSFZJN0hkWTZ6VDhQdmJBM1AwNVNp?oc=5",
-   "published": "2026-12-24T01:32:00+00:00",
-   "topic": "কৃষি"
-  },
-  {
-   "title": "নীলফামারীর ডিমলায় তিস্তার চরে অনাবাদি জমিতে তিন ফসলের স্বপ্ন দেখছেন কৃষক, রেকর্ড পরিমাণ সরিষার আবাদ | ফটো কার্ড",
-   "source": "karatoa.com.bd",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1kVHQzaXZJUWV5Ulk2akU1QWRGZENEMEkySVFtUEQzN1JxYnZDcVY1bW1xRktxWFFzVV9TaWdaNzBCVXp2RXhMZEVVNDFKYlJ5d2Q4NkpLaGFmN0Zm?oc=5",
-   "published": "2026-12-24T00:57:17+00:00",
    "topic": "কৃষি"
   },
   {
