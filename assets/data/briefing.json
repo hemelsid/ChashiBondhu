@@ -1,62 +1,104 @@
 {
  "version": 1,
- "updated": "2026-12-28T06:34:18+00:00",
+ "updated": "2026-12-28T22:28:34+00:00",
  "items": [
   {
-   "title": "হিমালয় অঞ্চলে রেকর্ড তুষার-বৃষ্টি, ৪৮ ঘণ্টায় প্রাণহানি ১২ জনের",
-   "source": "https://citizensvoicebd.com/",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4tZzFHb3JBcXpWUHNtTXlaVnJnWmRxNXQtTmUxUFJjMTExR1FiS1djazNUc1BWOVc3ZEw2MGIwQm51b1Q4eUZyZUZIUjhydDJJVk05cWNjVjVfY2h1UWc?oc=5",
-   "published": "2026-12-28T06:30:56+00:00",
-   "topic": "আবহাওয়া"
-  },
-  {
-   "title": "ভারতের হিমালয়ে রেকর্ড তুষারপাত ও বৃষ্টি, ৪৮ ঘণ্টায় মৃত্যু ১২",
-   "source": "Dhakatimes24",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5OZ0ZHaDVkRHBnTFBzeFU5U3g5MmlwVkNvY1RoSUZ1NmJVdjdGa19PUDJDa3lJNzlFdnJMWXZlWEtWU0dZa2xHVF9QZjlQRWZwMEZpZEFWRURadw?oc=5",
-   "published": "2026-12-28T06:13:00+00:00",
-   "topic": "আবহাওয়া"
-  },
-  {
-   "title": "হিমালয়ে রেকর্ড তুষারপাত ও বৃষ্টি, ৪৮ ঘণ্টায় ১২ মৃত্যু",
-   "source": "Kaler Alo",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE00bndDSEhzRzEyWHFhT1NEZXVkREx1WHBZaHRyRF9yaE5pZzZabHhPbnBQZzBGWHUzbG1tV29vdTJtWjZnV3NjbEx3RE1RRGNlYnlFcUplTUo?oc=5",
-   "published": "2026-12-28T05:57:00+00:00",
-   "topic": "আবহাওয়া"
-  },
-  {
-   "title": "ধান ছেড়ে ফলের বাগান, বছরে ৪০০ কোটি টাকার বাণিজ্য | কৃষি",
-   "source": "citizensvoicebd.com",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Na2Jzakd1RmZQTTJDcGNZM2gxZkZBSkd5TDJqazFCVV9TM1Bqb1J3SFNiVUJMYXc2eHZhS3FoT1ZlS3RoMm8xXy1MNktXdmFBd2gwVlZQZVNTYjA?oc=5",
-   "published": "2026-12-28T05:20:42+00:00",
-   "topic": "কৃষি"
-  },
-  {
-   "title": "হিমালয় অঞ্চলে রেকর্ড তুষারপাত ও বৃষ্টি, ৪৮ ঘণ্টায় ১২ জনের মৃত্যু",
-   "source": "প্রথম আলো",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBoaE5RMFpqM1BRS3JmRmlKNVlpbE1tdWhfdUJTbEhRQVp6RWpGalBhaElWdktUZmEzRTUyeF9mejlmSUhNcGhsdzlrME5GdUJVbjhnZFI5MGRRZTJ2SlHSAWtBVV95cUxNWDhzM2xsVWZoc0RTRGRpUWpraEZtb1ZmcnpLLVBWLUJWTU8xbG5PZTI4bi12b3RSNS1JTkItdUNDa0hSTjlVNnJYUG41ZmxsMGJZSkl3UmF6eWdyRU5kNGxPNy0zY01UMHR6MA?oc=5",
-   "published": "2026-12-28T05:14:18+00:00",
-   "topic": "আবহাওয়া"
-  },
-  {
-   "title": "পশ্চিমা লঘুচাপের প্রভাবে দেশের কয়েকটি বিভাগে ভারি বৃষ্টির পূর্বাভাস",
-   "source": "dbcnews.tv",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA3QUNScTZZN3V5X0syRmNZRFFRc1VqWkhBQVVoNTJyVWxLWFhwTGJwcUpEbEVLU0JfX2hOWGtSejg0WVdmdkM0dUt3?oc=5",
-   "published": "2026-12-28T04:41:18+00:00",
+   "title": "আজকের আবহাওয়া: পাঁচ বিভাগে গুঁড়ি গুঁড়ি বৃষ্টির আভাস, সারা দেশে ঘন কুয়াশা",
+   "source": "https://bhorerdarpan.com/",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5QOFZ4cURncDdkTm1lY3I5TU14Q2JQc1JFSmZsZ0RMNXh6WlFTeTZNOWZwLXZ0dWQwNElhYWM1cFJZNnFCZUFKMFZ0c3NsOV83VkE?oc=5",
+   "published": "2026-12-28T18:55:28+00:00",
    "topic": "আবহাওয়া"
   },
   {
    "title": "পানিফল চাষে সফলতায় খুশি কৃষক",
    "source": "SAMAKAL",
    "url": "https://news.google.com/rss/articles/CBMigwNBVV95cUxONGhKX0JMMkZOblpnOGk3OGZMN1c1VUVzYi1xTHljTjdCRFcxUjdUS1UxdUh2SVlVQXBuLTlicHA2eEZmbjJTMDh0TkRkOGpRR3pvV1IyUENEOEhlVEhQVWJka05LbmhPWG9weWxLRmJocXFhaXh1ZDZ4Sk5fTXQydzBybTR5OFByYkFia01RNm1UZFhsLWcxQlZSTXRvNEJyaF9SZ3RtX3pRekltOXJGZzdSb19ERk5EWC1iMzBFeE1aQlZoaVp3LTM1cEtjQU53RzljXzhUaWY5WHp0dVZWeE9icUQxbjFxLU44YTN1ZDB6eldZNDJ1Yy1UUGFCdWdQeHp3V0VpV2ZCLVNfS3N6dHFacGs2cC03UllMNFBvbW5tbkNhOTMwNklQUUo5SG9jLU84TG1qV3VZeElxZ1RUZmVIanU4QndwbHF4WnF5ZUZhN0lrRXZhR0IyM19ORGxVamNZa3FwLV83WXZmS3Q3emZzT1dlOFlXR2E3d2NHcGloWEE?oc=5",
-   "published": "2026-12-28T04:21:15+00:00",
+   "published": "2026-12-28T18:09:26+00:00",
    "topic": "কৃষি"
   },
   {
-   "title": "পাঁচ বিভাগে বৃষ্টির আভাস, ৩১ ডিসেম্বর থেকে বাড়তে পারে শীতের তীব্রতা",
-   "source": "Binodon69",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE44V0h5UWVsVURWei1kb1JZU3FUYnBremV4anQ3STFMUnRKUVFNdDF5RlhtZFVub2J1b3dEckNXbWdzNjZSWmhOOFNFaXYxXy14dkNCMTg1aDdEemlXTFctQlhR?oc=5",
-   "published": "2026-12-28T02:20:22+00:00",
+   "title": "২৯শে ডিসেম্বরের আবহাওয়ার পূর্বাভাস: বিকেলে মধ্য ভিয়েতনামের আবহাওয়া শীতল ও রৌদ্রোজ্জ্বল থাকবে।",
+   "source": "Vietnam.vn",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOR3RDMjdEQjVDazI3MEdlYUhWckdoaDR0RTVEUlFxNUxrTUNNbE5qOWlsVnlxaU9ySVdTQ2hCVXUtZ2tSNU0ycWh1eVA1OGp4bGRLZDQzNm45bDlZa2JQVnRxeXQ1bHBLUFd0alE2NDlsVlZyd2dYLXVPclYzTVpIYmxaUEJtZmRZXzBOYm5fY0xKLU0?oc=5",
+   "published": "2026-12-28T18:09:13+00:00",
    "topic": "আবহাওয়া"
+  },
+  {
+   "title": "একটি নতুন শীতল বায়ুপ্রবাহ এগিয়ে আসছে, যা বছরের শুরুতে উত্তরাঞ্চলে বৃষ্টি ও ঠান্ডা আবহাওয়া নিয়ে আসবে।",
+   "source": "Vietnam.vn",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPejVFbEE4WHlyQ3FtbkoyMlVtT1ZfblF6UWJaZUkzdWdOLVEwc2hIV0ppaVVrV1dmcDdiak5zRTgwblVVVVdOeV9oaGg4ajc2UzFWVHVpcjhieF9tS0lheWx5bnlMejFSeGN5UGVBRDJDVzNJYTFIQ09ZVjRYb05iemxlQnY3LUNibm9QS0wxZ3VUYjNHQW93cG80cUpyS2s?oc=5",
+   "published": "2026-12-28T16:56:28+00:00",
+   "topic": "আবহাওয়া"
+  },
+  {
+   "title": "পাঁচ বিভাগে হতে পারে বৃষ্টি, বছরের শেষে শৈত্যপ্রবাহের শঙ্কা",
+   "source": "www.news24bd.tv",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBoQ3hqUkpubDduTGJack5ZQUx2Q3NiaFlVT29leHVOTVhhdEFKVHpKWF9TUmNxTEZLNllhcGRmS2RUMm9sT0d6aVpXaWFMWEE?oc=5",
+   "published": "2026-12-28T16:06:11+00:00",
+   "topic": "আবহাওয়া"
+  },
+  {
+   "title": "ডিমলায় কফি চাষে আগ্রহ বাড়ছে, কৃষিতে নতুন সম্ভাবনার হাতছানি",
+   "source": "Jaijaidin",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1sYmZtNGN3QklCcWRCc2RiM3FIaDFTakQ3Z0FqYy1qNmtrNVRtUDZUWGNzcFRBNDZnc2pocWRsa3VVYkl1MUJmVV93d2JrMEk?oc=5",
+   "published": "2026-12-28T15:16:41+00:00",
+   "topic": "কৃষি"
+  },
+  {
+   "title": "পটুয়াখালীতে ১৪ হাজার ৫৫০ কৃষক পাচ্ছেন বিনামূল্যে বীজ ও সার | জাতীয় | বাংলাদেশ সংবাদ সংস্থা (বাসস)",
+   "source": "Bangladesh Sangbad Sangstha (BSS)",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5OT01GbmEtblFsR3NYcjdKa3ZDc0tibmRFT2YyeVFMR3Fobmd4bnFuNmdxYzYxUWhVQURuSmo0S1lHNDFxNFBETURnNkxyMWUyMlZWaGZKWElFdw?oc=5",
+   "published": "2026-12-28T14:34:00+00:00",
+   "topic": "কৃষি"
+  },
+  {
+   "title": "শৈত্যপ্রবাহ নিয়ে যা জানাল আবহাওয়া অফিস",
+   "source": "Dainik Amader Barta",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQXVlTGFIN0NybW5iNDE3UURPS2hxWTFPMklqSnNqZG82NENRLXFMUHBLd1FJZDJLNGVKTnBlLXJid1FPTG1lbTZKSVo1d05acTNkYU01YUF1UGEwR3daaHN0cmJFbFN0VmZ3WGF6OW8tMV9IeDJJZ3E0MUw1YUZZOU1KWTFXeVlvREx4MHZ4TDNLODFBekl0ak80MA?oc=5",
+   "published": "2026-12-28T14:29:49+00:00",
+   "topic": "আবহাওয়া"
+  },
+  {
+   "title": "পাঁচ বিভাগে গুঁড়ি বৃষ্টি, আসছে শৈত্যপ্রবাহ",
+   "source": "Dhaka Mail",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE96WGNIUE5xenNRa1RqRDdYdVFrd0Qyb1hCd1pWaUhVUnVnVTZpbDAyZUE0V1NCbkVobTVBY3BvMEFjMlpmVEt2cllVTUVIR1p6aFE?oc=5",
+   "published": "2026-12-28T14:02:37+00:00",
+   "topic": "আবহাওয়া"
+  },
+  {
+   "title": "নোয়াখালীতে ধানের গাদায় আগুনে পুড়ে ছাই ৭ একর জমির ফসল",
+   "source": "dbcnews.tv",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE50NUNMcVdBRUNEXzNOLVVhcFJFTG54a3M5ZUpaeWZ0YkJHTU5oTTlmQlpZNk5ZWTRYSTNIdlZ3MnZEb00zem5fb2tn?oc=5",
+   "published": "2026-12-28T13:45:42+00:00",
+   "topic": "কৃষি"
+  },
+  {
+   "title": "জবই বিলে বাহান উৎসবের উদ্বোধন, ৩৫ কোটি টাকার মাছ উৎপাদনের সম্ভাবনা",
+   "source": "Amar Desh",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5zWXR2VXZqU1NibVZELV9sQ0x2cnFFVWRRYXBJc0c1cVpralBhcXRiaktZNDRFTlpnMU9VUkhZaDd5eGl2T09zVUdrS1loODV6THVPT1NyZ2poT0VjRXFFSkxRR0dpZHZmbHhPVnYtWEXSAXZBVV95cUxPZDJJZGc1RXZENTFPbHh1ZGczdWdQYVNvdmFOVUNYbGU2RzV3VE4yLXVxMXZlVTdKZ19UcG9HRU9aek5KTkxZUkF5cXNvSmJxVkExcXBJdEkyR2pjYlhzR2VZbDZhQXYydGZRbUlqSnVRRnE4QTVn?oc=5",
+   "published": "2026-12-28T13:12:22+00:00",
+   "topic": "মাছ"
+  },
+  {
+   "title": "ডিমলায় কফি চাষে নতুন সম্ভাবনা, সফলতার স্বপ্ন কৃষকদের",
+   "source": "Swadesh Pratidin",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9rb1FQcVIxR0laT1dCdFp1WUlrbXRwRUxrcHJxSHRvTzJTQTdfcTY3WlQ1OW1BWkNYWVQ0WWdydk9QMjhDWkNRYTZpOFNHa2lBekt0TFR3?oc=5",
+   "published": "2026-12-28T13:02:00+00:00",
+   "topic": "কৃষি"
+  },
+  {
+   "title": "জবই বিলে মাছ ধরার উৎসব, ৩৫ কোটি টাকার মাছ উৎপাদনের আশা",
+   "source": "The sangbad",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE8tTVc4LTgyYkZ5SkR2RThjSjVOV0dLZUYxRG1wX2Jfbk9sRFpMX3Q0Nk5FR3NDS05pN2o0cV8tR2NYeW9KQnc?oc=5",
+   "published": "2026-12-28T11:40:00+00:00",
+   "topic": "মাছ"
+  },
+  {
+   "title": "ডিমলায় বাড়ছে কফি চাষ, কৃষিতে নতুন সম্ভাবনা",
+   "source": "Ajkalerkhobor",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5VM3YzM0ZNczlndllaSFk0S3J2S2p3RFZ2SnNjeVNwMEJsZWxDeDRfMUdPNnh2bTBtdzE4clo5QXUxX0Q5d09vdDVTVUZGX2lXNE40?oc=5",
+   "published": "2026-12-28T11:12:00+00:00",
+   "topic": "কৃষি"
   },
   {
    "title": "চালের বাজারে স্বস্তি ফেরাতে চাই কার্যকর নজরদারি",
@@ -66,18 +108,11 @@
    "topic": "বাজার"
   },
   {
-   "title": "তিস্তার চরে সবুজের বিপ্লব বদলাচ্ছে কৃষকের জীবন",
-   "source": "কালবেলা",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE52QVJvdWdkNnpxSXhRb2htb2hUOG4xODZLUmVYU2pyLTNEZG82R0dIYWlyTFAxR0FwOVBFbGxyTm80dlgxLWM0czdSVGoxUGlFakhTcmpmOTVGRU53bjVV?oc=5",
-   "published": "2026-12-27T18:00:00+00:00",
-   "topic": "কৃষি"
-  },
-  {
-   "title": "দিনাজপুরে আগাম ফুলকপি চাষে কৃষকদের সাফল্য",
-   "source": "Ajker Bazzar",
-   "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQTEhjcXFjMmpiVHVvVUQ1dmM5MUhJcl9QSHNRZHRUaUdEZVNLVzdkSGpBRXdfcUtXVzJvTFVBWTlQcVJpOWxscVhWNlE4LWw1QlNPellmazhwZXlBSDdvRkFZem52SjlNR1Y4S3FwSTc0ZXdQVUlhZ2xXY05lY3V0YzdQd2otMXJLTnpxRWxsLTFMYWJ3cUFiUkRxNE02dTNLcVZNcW96MGhSNzB2UTJYR3VYUlJkaWUwWmx2eERyaE1SUDZlV3V2ek0xMWdlSUdyVWxlcUFUVXVYUmpnYnY4N3VzbGx5VmZvVy1iREFzYmFWVjUybzhScTFPcHhBNVFHdXRnR05CNkZQU0hRaDNkUEQxRWR0SWx5Qko3dFBXcXJfRHhTcDhQckdQZGQzWWNIQTNwM3k1anVUMm1WZE1KTHRMSQ?oc=5",
-   "published": "2026-12-27T17:01:42+00:00",
-   "topic": "কৃষি"
+   "title": "ঢাকায় পেঁয়াজের দর কমে ৪০ টাকা হয়েছে, ডিমের হালি ৪২ টাকা",
+   "source": "Dinajpur TV",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Sd0tlem9GZmU1UEwyMjkwVUxPNWE2OEtoQ3lRaDVuZWFYVkNib0ZCMHJ2eUJ4ajhCTURGYUxLM3RJbnRPakFpQ1NVWXpvLU9EQkE?oc=5",
+   "published": "2026-12-27T19:51:32+00:00",
+   "topic": "বাজার"
   },
   {
    "title": "শোল মাছ চাষের সুযোগ উন্মোচন এবং টেকসই বাজার তৈরির লক্ষ্য।",
@@ -105,41 +140,6 @@
    "source": "বাংলার আলো নিউজ",
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4yczJpa1dMVjlfcURuNWJQVFhKaVAyRzJIUWJmVlkzYmZfVElEMjE4YjBCc1lUODlaWDRrVDA2R1hyWlc3REpMSklCd3ExQ185WG9aSw?oc=5",
    "published": "2026-12-27T11:56:02+00:00",
-   "topic": "বাজার"
-  },
-  {
-   "title": "পটুয়াখালীতে মাচায় মিষ্টিকুমড়া চাষে স্বাবলম্বী কৃষক আমিরুল | বিশেষ প্রতিবেদন | বাংলাদেশ সংবাদ সংস্থা (বাসস)",
-   "source": "Bangladesh Sangbad Sangstha (BSS)",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAyYVNwY0ZHQ1BrSmVVTl9CUUVEc2RJZGFnang0QTNERmpLSGxBNm1aUVVIa3I2VjZJZU5tZkpsQ0ZrNEFZeXI4dXByMDV2MzlPM0FPQWNVNDR1MENodjVUNExn?oc=5",
-   "published": "2026-12-27T11:32:00+00:00",
-   "topic": "কৃষি"
-  },
-  {
-   "title": "রাজশাহীতে মৎস্য গবেষণা কেন্দ্র স্থাপনের উদ্যোগ",
-   "source": "Jagonews24",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03Mm85QkVSdmtWZG9yaUJadXNrZmZuV1NjX0ZCUG44clhxWlQycEJQNjduNWVpZHNFXy1seEc5Q3ZOQ0o0YVItWmJDX3RncElVa25pcEhWcXJIUzA?oc=5",
-   "published": "2026-12-27T10:56:24+00:00",
-   "topic": "মাছ"
-  },
-  {
-   "title": "থুওং জুয়ানের কৃষকেরা উচ্চ প্রযুক্তির কৃষির ধারার সাথে তাল মিলিয়ে চলছেন।",
-   "source": "Vietnam.vn",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOb2diT3BHYzIzWEJpMlYzY2NFa3JWTW1NOVgySkVDQmhya0MxUlRESlcxWTRmZHo3WWR0c2lyWWZCV01lOU5RaGtOTE5JcEcxeFY3MVdqWXQ3YTBBTElHTEs2TElwa3Y5d2Z2cmV5Q1d4QkxITWFjMG1CRHlLR3RpZlY3Ry1nN2FHZk1MQ2ViZUpUM21v?oc=5",
-   "published": "2026-12-27T09:44:41+00:00",
-   "topic": "কৃষি"
-  },
-  {
-   "title": "তথ্যহীন বাড়িভাড়ার বাজারে অন্ধকারের ব্যবসা",
-   "source": "Bangla Stream",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE54cmFnVXM3WDNxajR1S0I5ejNqTjUzOFJlQjg2Rk5qZGxsc1ZSVnpJcmJiMG9oUVBFeGNGaDAzWWh1QThjd1VNMGM5emZnUjI2T3VSYkotVVNwZ3NIQWJz?oc=5",
-   "published": "2026-12-27T09:37:00+00:00",
-   "topic": "বাজার"
-  },
-  {
-   "title": "বছরজুড়েই নিত্যপণ্যের বাড়তি দামে চাপে ছিলেন ভোক্তারা:ক্যাব",
-   "source": "Campus Times",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5yTVdJR2NFNFh5RHVwR0dEb3EyXzExTWdhd3l0cHlEVnc0Y0RTU1FBSFlmbU1iSW54YXlIbG42YmVwZDFCTzc4em41T2FTbXEwS3BEQUhVRl9GZmFMM29r?oc=5",
-   "published": "2026-12-27T05:51:00+00:00",
    "topic": "বাজার"
   }
  ]
