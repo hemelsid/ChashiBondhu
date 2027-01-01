@@ -1,131 +1,145 @@
 {
  "version": 1,
- "updated": "2026-12-31T19:50:59+00:00",
+ "updated": "2027-01-01T06:55:40+00:00",
  "items": [
   {
-   "title": "পশ্চিমা লঘুচাপের প্রভাবে দেশের কয়েকটি বিভাগে ভারি বৃষ্টির পূর্বাভাস",
-   "source": "dbcnews.tv",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA3QUNScTZZN3V5X0syRmNZRFFRc1VqWkhBQVVoNTJyVWxLWFhwTGJwcUpEbEVLU0JfX2hOWGtSejg0WVdmdkM0dUt3?oc=5",
-   "published": "2026-12-31T16:25:15+00:00",
+   "title": "বছরের প্রথম দিনে কাঁচাবাজারে কিছুটা স্বস্তি",
+   "source": "Apan Desh",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4yaExDYVpBUmplMW5zV0NSRUZsblNxUUc2eUJhZ1J0Skk0LVFPT1lMYXRXZE5tMGpVaXFkTFJmTWFoRlR6Mmw2aENwWlV5bHIwZk1HSXJzTUVwekZfQ1BF?oc=5",
+   "published": "2027-01-01T06:16:32+00:00",
+   "topic": "বাজার"
+  },
+  {
+   "title": "এল নিনোর প্রভাবে ভয়াবহ খরা, ফসলের ক্ষতি; স্বেচ্ছামৃত্যুর অনুমতি চেয়ে ভারতের ৫০ কৃষকের আবেদন",
+   "source": "The Business Standard",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE51dHk1N2RmeFdPVUFNVWV5NHl3ZU95cXVfTmhYRGhtOFRDWWVjSjFhSTVPQnluWXB2LUM4UlRLaGM0RVdpOXRpWEh0cHUycG41TlF3NmFwSDYwelZhcmc5aGFjZHhNUklYYkQ0eVBQdkVtdw?oc=5",
+   "published": "2027-01-01T06:05:48+00:00",
+   "topic": "কৃষি"
+  },
+  {
+   "title": "শীতের সবজিতে স্বস্তি, কেজিতে কমেছে ১০-৪০ টাকা",
+   "source": "Dhaka Mail",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE91NW54eVVnLWpJWEFRanlnVE1kelVvUjkySHFNOEFWR3BkV2R3R1ZZblRXTTB3c1h4dV94VnhrLTRRMlFVVG5sQ2F2RXY?oc=5",
+   "published": "2027-01-01T05:50:23+00:00",
+   "topic": "বাজার"
+  },
+  {
+   "title": "পেঁয়াজ-চিনি-মসুর ডালে স্বস্তি, উল্টো চিত্র চালের বাজারে",
+   "source": "Dhaka Mail",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE56LVdzVndDRmp2azZPZlBYX2VyaHFid25RNnZwRy1ReUlEQU1VRm9pUExrN1kzTGxTY3lRSjhwcjNiblMzU1F1YTlXc0I?oc=5",
+   "published": "2027-01-01T05:41:39+00:00",
+   "topic": "বাজার"
+  },
+  {
+   "title": "সবজির বাজারে স্বস্তি, রমজানের আগেই বেড়েছে মসলার দাম",
+   "source": "এখন টিভি",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5wMzhTc0RoVGQ4WlpSLXBuOEtsMlRSUzFGWWxhTmhwSmNsQjR5bjNZdVpVRFhEZUZXcWdydFhhWkpXakd6WFY0RVc1OHlCeExQanI1S1J2ZnhVVmNVdG9IRzZ4dFg1b2E5NVhB?oc=5",
+   "published": "2027-01-01T05:40:17+00:00",
+   "topic": "বাজার"
+  },
+  {
+   "title": "নতুন বছরে দাম কমে স্বস্তিতে থাকতে চান এক গৃহিণী",
+   "source": "muktokontho.org",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9QNm54U1lESzFFdjhvWGQzN01yNHA2bS1xbjVmQXQzdHlLQ1J0T04yVndDZDNtQmMxVjR0enc2TXpWU3RLN0Z1WVBLbk1wb0ZCZC1rS0hub2V5QTNGN0lJc1FHTEFIbnZsMVB2NzdyWQ?oc=5",
+   "published": "2027-01-01T05:09:08+00:00",
+   "topic": "বাজার"
+  },
+  {
+   "title": "ঝড়, বন্যা ও টর্নেডোর তাণ্ডবে বিপর্যস্ত ক্যালিফোর্নিয়া",
+   "source": "Dhaka Mail",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE96LVpUbWZicm1Cdmd1UWROQmRiXy0tdVh0U1NkTWo2Vm1CNm1rZklLWlBtU3U0UTFvSC0xNnJHVXRsY0ZKSU9IUjMyOVVvbnQ1OWs5Rg?oc=5",
+   "published": "2027-01-01T04:32:06+00:00",
    "topic": "আবহাওয়া"
   },
   {
-   "title": "South Bengal Weather: নতুন বছরেই নামবে তাপমাত্রা, দক্ষিণবঙ্গে জাঁকিয়ে শীত পড়ার সম্ভাবনা সপ্তাহান্তে",
+   "title": "১ জানুয়ারী, ২০২৭-এর আবহাওয়ার পূর্বাভাস: শীতল বায়ুপ্রবাহের আগমন ঘটবে, যা উত্তরাঞ্চলে ঠান্ডা আবহাওয়া নিয়ে আসবে।",
+   "source": "Vietnam.vn",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOXBzOENIaXMzY0F0LWVsbGNVOG1tQm5rYTlBSFZtU20yUXotQVBDUnZCOEliemJiRThjQ2tyT2dMc2M2VVRYV2JvYVUyUll5S3EwbWxYbnM2MUg0SjVIM2s3RnhudFZZZFMwMlJoM2QyOWV3MWRXbVhFWXBhbHVNWUVYdTJUZHpPSTdKYWh0LTZkTnczX2pwVGlR?oc=5",
+   "published": "2027-01-01T03:48:37+00:00",
+   "topic": "আবহাওয়া"
+  },
+  {
+   "title": "আজকের আবহাওয়ার খবর ও পূর্বাভাস ১ জানুয়ারি ২০২৭",
+   "source": "প্রবাসীর দিগন্ত",
+   "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQOXVUaVpJX2lCQXdaMWl3bllYYTMxa3VzamxhZ0o1dlJBY09pVXlKelZKWDJua1MzVXNjd0k3RUVobHlTckVsazFOY3k5UThsV0JsV3pRdEZBVzE3YXlJTmVKUnJEYlpGQzNjdDBETV84NFZraGhhV05uNmxkWmdlMWwyV1RhWmllbWEtYXRoTTA5dVgwVkJtbElQczhvZ0c3cVhXTW9pdDM5NUR3WGpDS3ktRHRwSGZHT0UtU0Z0MFFNdXNVa2NxSDgxeG5CNmJTNy1mdk9OLVA0aWVObmZaNjZjOFVNb245UDVVRkVlY0NMeThCV0l0TDVGOWpDdldWc2F3UTlTMEJxUGpCM1VNNkpWWFM3ZDdIZHhVV3pfRG9kbzlQ0gGjAkFVX3lxTE9VOV9xcnlQU2pBbWFnOUFjT1RMX1pBVVpXanpOeXpXbzdvajlPcnM3LU9sUE9FeGxzcnhqa0YyZHdyWXlOOWlOcVd0Y29jdG5IQkd6aHhtQUczVkpjYmYzb29oVWNFNzMybDdlbUJ3cV93Y003eWdGTVd0OXI3cTYtRTk2NFFtTUxLckpoTjJMZmNKcEdpbjBscHY2S0xseEcyS1hmZVpZZXBTaWI3dDdOVXlCWExxRkd0d09nT0FmSWZpcmFhd29kcHkweEJScEtTeEROaXpyU3VvZHBTUzR4cVFCVHB2cF9wdndkX2xpZWpwQjFrSFRncldoNlVMXy0yTkxHRTZ0VVItTGhMc2VBUDhlQjFrd2k3WF9GMTF3aWQydw?oc=5",
+   "published": "2027-01-01T02:47:17+00:00",
+   "topic": "আবহাওয়া"
+  },
+  {
+   "title": "১লা জানুয়ারির আবহাওয়ার পূর্বাভাস: দক্ষিণ ভিয়েতনামে রাতগুলো শীতল এবং দিনগুলো রৌদ্রোজ্জ্বল থাকবে।",
+   "source": "Vietnam.vn",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdnIxdk5SZkM5RUtQcVhzZTZFcVFGbEl3WHVzWEMtWjlmTHotYzUzYy1tU21Wd2pjRm9XeFhLY21CeEp2eFFMRmxJNVBMU2I1WnFoeHMwTndiX3JoNjY5VE9QNThGYUpFUV9ieWVjaXJrZnFlaGh4ZG1rd21BRGwzM0ZB?oc=5",
+   "published": "2027-01-01T02:28:28+00:00",
+   "topic": "আবহাওয়া"
+  },
+  {
+   "title": "সবজির দাম কিছুটা কমলেও নিত্যপণ্যের বাজারে স্বস্তি নেই",
+   "source": "Bangla Stream",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5TLXpmc3JDcVNJWElORzhSa0VmZV9wQUNhU1F1Z3hoZkl0N2dEeDV3dE5IcFJQU3lHVDVyUS1EUEhpaUprN09UOUhwdVlvY1pVd01ZYUUtRXA?oc=5",
+   "published": "2027-01-01T02:01:22+00:00",
+   "topic": "বাজার"
+  },
+  {
+   "title": "বছরের প্রথম দিনেই সংযুক্ত আরব আমিরাতে বৃষ্টির পূর্বাভাস, বাড়বে শীত",
+   "source": "dhakapost.com",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9hYmhSWWR5X1pkRVJsYzl5VUh0bXNBbmpiaEpNR2pkcm9NOHBtMWZqX1FaN1ludkNxWWgteGxvcVNLZzlzYnJJaTFibjlBZUQ2WlE?oc=5",
+   "published": "2027-01-01T00:16:39+00:00",
+   "topic": "আবহাওয়া"
+  },
+  {
+   "title": "আজকের আবহাওয়া (১লা জানুয়ারি, ২০২৭): উত্তর ভিয়েতনামে তীব্র শৈত্যপ্রবাহের প্রভাবে শৈত্যপ্রবাহ আরও শক্তিশালী হচ্ছে।",
+   "source": "Vietnam.vn",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWG54SGhyaDZjU3I0aVlMVjZlaHdCT2toTm41MGpOdzZuZ21RVDJsYTh2all1RVVnalpwNGlVblFsaFRQdWdBMTJoWndKNzhMVG1nNE5SWXhSN24tY05iOFlLWVpzMVRrVm04bndjRkpSMzNCS1g3ZTk3VWNwRWdNay16WkdSTkp4TUk1bkQwYTgwSkRYSnZwT01yQQ?oc=5",
+   "published": "2027-01-01T00:01:20+00:00",
+   "topic": "আবহাওয়া"
+  },
+  {
+   "title": "উৎপাদন ত্বরান্বিত করার মাধ্যমে কৃষকেরা চন্দ্র নববর্ষের সবজি ফসল সফল হওয়ার আশা করছেন।",
+   "source": "Vietnam.vn",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQLXg1SGJTTURxbnNlWTJadnRZMzdNZThDZ3hHQURYNGhkVG1seVpERWE4Mk40cDl5OWRLaVR5LVZocTZkcGhtMlljVnI1VWNCd0VtM2YwNm5weUl0blE0cktUVDFIVzAtb3RsWkxQLXRHNEdxQmJqa0xoSTVOdWhlNw?oc=5",
+   "published": "2026-12-31T19:41:49+00:00",
+   "topic": "কৃষি"
+  },
+  {
+   "title": "কৃষি অর্থনীতিকে চাঙা করতে দরকার সাহসী সংস্কার",
+   "source": "জাতীয় অর্থনীতি",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNb2pkOFRTRUdva1ZVWUgzM0JUc2FUdEYwS1Zkd3FEcTlneUhfMEU2YlFoaFNTU2E2RWR6T2lkSTRoSWpoRnBuaEs0cWFTN3ZwYld1am5NSlJUUFVmTGtCSUdQWjI5c0IybHBoVzQ0QjBnZlJuMzFMd1pBVXhjb0tIdmV3c0FWWnplY2RqNEMydDNhZEFB?oc=5",
+   "published": "2026-12-31T19:17:01+00:00",
+   "topic": "কৃষি"
+  },
+  {
+   "title": "গম চাষে কৃষকদের সুদমুক্ত ঋণ দেবে সিরিয়া সরকার",
+   "source": "ইনসাফ",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9NcTdFV0RRb3c0VzdQc0xpbzJpUkgtQm5mSlhJRHNLa1BjYXZUelBZTHFmdmhSWkVQNDRjeWFEMTJrZUN2U0VqRDAteW5uYVFpbDBHWA?oc=5",
+   "published": "2026-12-31T16:00:00+00:00",
+   "topic": "কৃষি"
+  },
+  {
+   "title": "হোয়া ভাং-এর কৃষকদের বিনামূল্যে ফসলের পরিচর্যা ও সহায়তা প্রদান করা হচ্ছে।",
+   "source": "Vietnam.vn",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdmR6YWF5VmRRWEhtcnpUSE5ybjZBZThPZWpsUmRfMnZkVDAxQ3FNYnFWeVI2WGx1QWE1aEIwUzh4LVRKYVBDRGZCTUUxSTRPel9qRHZ1blVrOE9JZ1hpa1dUSUc3Nk1yQVdhdTljNDRyTEt4NGJub3d3OC1fMkFQMEdRRWo?oc=5",
+   "published": "2026-12-31T14:40:25+00:00",
+   "topic": "কৃষি"
+  },
+  {
+   "title": "নতুন বছর, কৃষকের ভাগ্যে কী আছে",
+   "source": "Jagonews24",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1TdjdYdzVFcWd2M2JaZGx6OTRCWVdsZVlIRVkwNEtROW5YSFk0bm1EUE9DMml4RDhYdm9IN2piTThrQU1FSjlreDZmWVE4bUR5U05GRndDbVRIdUJ2U3lr?oc=5",
+   "published": "2026-12-31T14:29:00+00:00",
+   "topic": "কৃষি"
+  },
+  {
+   "title": "চারা ইলিশ বাঁচাতে বড় পদক্ষেপ, মাছের উৎপাদন বাড়াতে একগুচ্ছ পরিকল্পনা মুখ্যমন্ত্রীর",
    "source": "Bangla Hunt",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdzQ0ZlA5Nm1LbURxU3cwZnZYc2ZWdWRVaklYMTJuSHN5aUpLUTNTaWE2Uk15cWFqc2c2dlM0bU9pS2RYLXZIaGl1aHVacU5uZ2hEd2dGczV0Q2JqVmo5OVBnQm9jbHpmWDRDbXB1OFJfNHBHQ1BfZkUxZXdKMlp3eDZYaUR4TW1tUTQxaW5mekJGV2x0amhqNTB6VEZZblZqYTRUQ0tUR3N3UnlrS2dJN3N4Ukc?oc=5",
-   "published": "2026-12-31T14:37:32+00:00",
-   "topic": "আবহাওয়া"
-  },
-  {
-   "title": "বছরের প্রথম দিনেই লন্ডনে তুষারপাত ও বৃষ্টির আশঙ্কা, সতর্কবার্তা",
-   "source": "Sylhet View 24",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9HdlBJdnMzaV9YRnNzLXhFTmVoVDNWUVZqcDREVEU2YmE2eUVEM2RKN2pUSWQ4TnVrWFlPZGFZNVRQQU9TclNRcE9EajdIUUNGMUhB?oc=5",
-   "published": "2026-12-31T14:05:00+00:00",
-   "topic": "আবহাওয়া"
-  },
-  {
-   "title": "বছরের শেষ দিনেও সেঞ্চুরি ছাড়িয়ে অনেক সবজি, মাছ-মাংসের দামও চড়া",
-   "source": "খবরের কাগজ",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4tbGhPai1mZnB3cmlnSVZqM1dKdjBrN013dGx6aU5LMGtUWTljS1JXX1lWNEF1TGhnRFZRUUNzZmdTUXQxQjNWOGF5dGVKOUQ2NURQV3BQQ3lhYnc0d1prOThpSHk4UQ?oc=5",
-   "published": "2026-12-31T12:15:31+00:00",
-   "topic": "বাজার"
-  },
-  {
-   "title": "আজ রাত ও আগামীকালের (১লা জানুয়ারি, ২০২৭) আবহাওয়ার পূর্বাভাস: উত্তর ভিয়েতনামে শীতল আবহাওয়া, উত্তর-মধ্য ভিয়েতনামে বজ্রসহ বৃষ্টি।",
-   "source": "Vietnam.vn",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONmlLOW9sbUVLMW91a1BSZG5yRXIwTURKS3c2OE5aY1A1VGFlUU1zcnRHdVdBTFhVX0swSTMzSDZaVnlma3RRU2JOZmVMQU9wdWpicTlTOTlzalFyVlpWRTRpZy1UcVlaRmZEM1l1X1hlTDBYaVpNSlZfYmxtXzVOQ1p2eVhwTjdSQXZmd2pmWVExUExGbVNkTTZrVjNfSXEzNDVNSlpFZng0anVrc1AzMw?oc=5",
-   "published": "2026-12-31T10:34:48+00:00",
-   "topic": "আবহাওয়া"
-  },
-  {
-   "title": "ঠান্ডা আবহাওয়ার কারণে ডাক্তাররা নির্দিষ্ট কিছু গোষ্ঠীর মানুষকে আতশবাজি দেখতে যাওয়ার সময় সতর্কতা অবলম্বন করার পরামর্শ দিয়েছেন।",
-   "source": "Vietnam.vn",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdnNLUDlrMGptOFpFVUZncU5qa0pUbUxFLWRZb3o4cjU3UGZBa0h2czJRUE54a2NxWGpSMGZlMHV5OXd0ZFpEcDI5LVd5X0JsQ3pZZ01saHBJc3Zac0RoYmx3cnlFSllsQWMtaEtLaWh6SVVsaWJfVExtTF83em9xLVB3bk9OOS1RV0FlcndqYjJpdzUwRlJlano2QQ?oc=5",
-   "published": "2026-12-31T10:34:02+00:00",
-   "topic": "আবহাওয়া"
-  },
-  {
-   "title": "রংপুর ও রাজশাহীতে হালকা বৃষ্টির পূর্বাভাস",
-   "source": "খবরের কাগজ",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9VYjcydkM0c0RRRDhQSG83WkNDb3luUTNCS09mV0F3Q29acmx5cnM3eU96T2JyMmJrZXB2X2h3WGpRVmV6RWRXVkNWZWE1YXBjUk1vRGdQaw?oc=5",
-   "published": "2026-12-31T09:59:06+00:00",
-   "topic": "আবহাওয়া"
-  },
-  {
-   "title": "রাজধানীর বাজার: কিছু সবজি ৫-১০ টাকা কমলেও চড়া মাছ-মুরগির দাম",
-   "source": "খবরের কাগজ",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBEWFVqV1JkMlZXUERDWjBFZjltUm1RSUk5RzRQNS1UMk1DZHlJZmo4N1RPLThwU3BCRU50N09GTDhtczZLc1BGcjUyOGNZNktfWkV5MDc5ODJjemI1andBVnd5aUw?oc=5",
-   "published": "2026-12-30T12:26:13+00:00",
-   "topic": "বাজার"
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRzB2MVY3aEdZZXRmT25iTHR0eU1iRnFnS3dNQTFvT3lqTFhXZWRrc2l3amJ5MXJDVDk5OS1UZC1xZDVqMkZZZXJaTURhQmdmb0NwLTRwQ2FmREhjb2lYVHpXZ0sxOEJpQjRoR3R6bDNrSDF0a0lqUEhMMmxDLTdjMlZoT1ZMc0N6?oc=5",
+   "published": "2026-12-31T02:32:53+00:00",
+   "topic": "মাছ"
   },
   {
    "title": "কান থো ‘কৃষি ও মৎস্য সরঞ্জাম - নদী অঞ্চলের স্মৃতি’ শীর্ষক একটি বিষয়ভিত্তিক প্রদর্শনীর আয়োজন করেছে।",
    "source": "Vietnam.vn",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMzRZTUFoNk9IdzNONE52VmozMWdyVzlnSjNBUUZKd05wLXJIMnVUZDVKZHhpenVJMWNSQmFIbVJDcDlDMnNuN3RWbTV0Z0VnNi1SV3Rqby1tNmFhRzEyM293Tkh2bEg3TmRmTXJ1ZE5lMVdUTUZieW10ZmdlNWJSWVBIQ2JKUUhEOU0xclFPZw?oc=5",
    "published": "2026-12-30T11:50:27+00:00",
-   "topic": "মাছ"
-  },
-  {
-   "title": "কান থো কৃষি ও মৎস্য সরঞ্জাম নিয়ে একটি বিষয়ভিত্তিক প্রদর্শনীর আয়োজন করেছে।",
-   "source": "Vietnam.vn",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYm1JLUlnTlJTQUREWm9leWJlNDdOcFd0UjZJdEpkTTZyY1ZwYWZkbFk1c3FVUjVROHFJOW8wSEI3VWdJeFM3SkQwUGxIN1VnSnEzNC1DOU9fckdHVzJ3aXlJZnJaWWFDRU91bDgzWC1vcDh6Si1NbzBRbkZGY3c2c2VjV2xwODg?oc=5",
-   "published": "2026-12-30T10:14:37+00:00",
-   "topic": "মাছ"
-  },
-  {
-   "title": "গোলাপগঞ্জ উপজেলায় সবজির বাজারে আগুন, ক্রেতাদের নাভিশ্বাস",
-   "source": "Jaijaidin",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE95dVg5NWhIRHljVmpFeFFvR2JaR2Eya0pkeHVwREx1VzBWOC03ZHNCM1d5M0xqM3E3Y0NucFVDQ0lhNlJNNFdhdjdSRjlQaU0?oc=5",
-   "published": "2026-12-30T08:13:43+00:00",
-   "topic": "বাজার"
-  },
-  {
-   "title": "ঢাকায় পেঁয়াজ বেড়ে ৪৫, বড় মসুর কমে ৮৫ টাকা হয়েছে",
-   "source": "Dinajpur TV",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA5MkpUTjhLTjg5UEo4ejg5V0pBbmRyTENLV2QwcTB2dVpmQmtLLUZJWUg5RE9jcGJYelhIQUFwZkVtWk0zRzRVN3hZQ2F2ci15WEE?oc=5",
-   "published": "2026-12-29T22:13:25+00:00",
-   "topic": "বাজার"
-  },
-  {
-   "title": "আজমিরীগঞ্জে সবজি, মাছ-মাংসের দাম চড়া ॥ দিশেহারা সাধারণ মানুষ",
-   "source": "Habiganj ExPress |",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1tckR3MTFMUzFUazdzeXhLV1pHcW9KNHNjVU93TzRiUUxST2hoZVRnYnBzSG9jNjMxbWVnZC1nRkRnWEZxX29WVGxwN3V5NlZ3U2RF?oc=5",
-   "published": "2026-12-29T19:25:00+00:00",
-   "topic": "বাজার"
-  },
-  {
-   "title": "ঘাটতি বা মূল্যবৃদ্ধি নিয়ে কোনো দুশ্চিন্তা নেই: ২০২৭ সালের টেট বাজার কেনাকাটার ভরা মৌসুমের জন্য প্রস্তুত।",
-   "source": "Vietnam.vn",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRnVCbXY1ak5aVlpfenpJdGJfNmJGdndzZE40U2wzM3g5aHVmR2JaRUtYdWVjeXdydFM3MDVtdm12LWRIU0lsOElzeno0Q3RzX29HM0NIaC1rUHMxeTREUC12SEI3SmgxSEVLTlc1ZzdPOGtvbl8yR3czZzUweVB3aFJyZkEza0NCUkRjdlhUY05DaEZIYXVXT1F0N015WHVm?oc=5",
-   "published": "2026-12-29T11:31:42+00:00",
-   "topic": "বাজার"
-  },
-  {
-   "title": "স্মার্ট মাছ চাষে ব্র্যাক ফিশারিজ ও ডিআইটেকের সমঝোতা",
-   "source": "dhakapost.com",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5aVXZtaHprQTh5d2hGSW5NNklid2VTbVlmZHpuSERPWHpWY09KN2l0ZHZFS0RjSGNpZVJHZHp3emo2UzVsY3pjU1RldFdUYWtOYVE?oc=5",
-   "published": "2026-12-29T10:47:59+00:00",
-   "topic": "মাছ"
-  },
-  {
-   "title": "জবই বিলে মাছ ধরার উৎসব, ৭০০ টন উৎপাদনের আশা",
-   "source": "The sangbad",
-   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBqWU4taTd1U0RFbWhQQ2dkd0d6cnNrTzFZUFdRX0l3QmE1NVk0S05XNkpkVVpYTWZHcFhUOVpWMjFScVFadlE?oc=5",
-   "published": "2026-12-29T06:39:00+00:00",
-   "topic": "মাছ"
-  },
-  {
-   "title": "সাপাহারে জবই বিলে বাহান উৎসব, এবার ৩৫ কোটি টাকার মাছ উৎপাদনের সম্ভাবনা",
-   "source": "https://aporadhtothyachitra.com/",
-   "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxQUHM1X1dqeWZIYzh3NjJPcGZ0TWZzN2ZMbnBxcUJGcXdXRnZsQ0xDQzFSZmFJWE9aMWpKbWFWSFhfY3hqeUNvR0Y1aUZ4Wk5iVlJqX19QbmpoWlNSclFDU190Umh0TGx1aHZoNTRTUkR2YnYxQVpSMnRGS21vMGhuU1J4ZEZib1QxcU1ELV9ZS0Z2bm81OXlkd1haSjhLNDdwTExzVEtuN3ZUcGhEMWdUS0VxY1pPN2hzNE0yby1FdWpKMldOR0JhYWdqdGxoVkxDRnkxaWZSOFpkLUNLc2hxOU5Qd1VzQ2ZRWEtNRHRhLVg3T2hUMnhxWVAzNXU5ZVhSckM1SHpwdERKazVLRDg1Y29Vd0phdEdUd1pCeW1oanZybHBnVVVZbTRKLUtLd2NRdTNJdUNtZlFaUUdsNDZ0aDc5WVJJcFY1OEJSbGUybVRCTnBDNE5Qbw?oc=5",
-   "published": "2026-12-29T03:24:59+00:00",
-   "topic": "মাছ"
-  },
-  {
-   "title": "জবই বিলে মাছ ধরার উৎসব, ৩৫ কোটি টাকার মাছ উৎপাদনের আশা",
-   "source": "The sangbad",
-   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE8tTVc4LTgyYkZ5SkR2RThjSjVOV0dLZUYxRG1wX2Jfbk9sRFpMX3Q0Nk5FR3NDS05pN2o0cV8tR2NYeW9KQnc?oc=5",
-   "published": "2026-12-28T11:40:00+00:00",
    "topic": "মাছ"
   }
  ]
